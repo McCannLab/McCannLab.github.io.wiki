@@ -2,21 +2,6 @@ Welcome to the McCannLab.github.io wiki!
 
 
 
-## Edit the website
-
-Below I provide the command line to use the website.  
-
-### 1. clone the repository
-
-For the first usage, you must clone the repository:
-
-```
-git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.git
-```
-
-Note that `--recurse-submodules` is needed cause so far the theme used is also a git project.
-
-
 ### 2. edit the content locally
 
 Once the repository cloned and Hugo installed, open a terminal and use:
