@@ -1,4 +1,4 @@
-# Install Hugo 
+## Install Hugo 
 
 *NB: if you do no intend to build the website locally, you can skip this part.*
 
@@ -6,5 +6,7 @@ This website is built with [Hugo](https://gohugo.io/), and thus requires its ins
 
 
 ## Clone the repository 
+
+
 
 
