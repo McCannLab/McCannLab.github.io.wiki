@@ -1,14 +1,6 @@
 Welcome to the McCannLab.github.io wiki!
 
 
-# Installation
-
-## Install Hugo 
-
-This website is built with Hugo and this requires its installation. The [documentation about this is very clear](https://gohugo.io/getting-started/installing/) and I (@KevCaz) strongly recommend the use of a package manager!
-
-## Install the
-
 
 ## Edit the website
 
