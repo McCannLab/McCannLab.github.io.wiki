@@ -42,6 +42,7 @@ website: http://kevincazelles.fr
 orcid: 0000-0001-6619-9874
 impactstory: 0000-0001-6619-9874
 gscholar: xzvcu7cAAAAJ&hl
+linkedin: kevin-cazelles-51552283
 ```
 
 Once the file filled out: your name, role and links to your online profiles

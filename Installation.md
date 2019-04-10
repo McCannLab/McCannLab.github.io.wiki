@@ -23,7 +23,11 @@ git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.
 
 ### For GitKraken user
 
-First, it may be the first time you heard about submodule, if so you should better check out [this section of GitKraken documentation](https://support.gitkraken.com/working-with-repositories/submodules/) out.
+When you clone this repository with GitKraken, you will be aseked whether or not
+you want to initialize submodule. If you want to build the website, you must
+answer 'yes'. If it is the first time you've heard about submodule, you should better check out [this section of GitKraken documentation](https://support.gitkraken.com/working-with-repositories/submodules/) out.
+
+
 
 
 ### Notes
