@@ -1,4 +1,4 @@
 * [[Home]]
 * [[Installation]]
 * [[Edit-Content]]
-* [[Edit-Website-Structure]
+* [[Edit-Website-Structure]]
