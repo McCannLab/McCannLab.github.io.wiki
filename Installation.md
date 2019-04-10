@@ -7,6 +7,26 @@ This website is built with [Hugo](https://gohugo.io/), and thus requires its ins
 
 ## Clone the repository 
 
+### For command line interface (CLI) users 
+
+You can clone this repository as any other repository
+
+```
+git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.git
+```
+
+But if you intend to rebuild the website locally then you need to include the submodules using the `--recurse-submodules` option. 
+
+```
+git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.git
+```
+
+### For GitKraken user 
+
+First, it may be the first time you heard about submodule, if so you should better check out [this section of GitKraken documentation](https://support.gitkraken.com/working-with-repositories/submodules/) out.
+
+
+
 
 
 
