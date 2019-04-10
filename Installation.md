@@ -29,7 +29,6 @@ answer 'yes'. If it is the first time you've heard about submodule, you should b
 
 
 
-
 ### Notes
 
 Sometimes, an update of the theme will be needed:
