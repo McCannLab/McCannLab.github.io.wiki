@@ -1,0 +1,10 @@
+# Install Hugo 
+
+*NB: if you do no intend to build the website locally, you can skip this part.*
+
+This website is built with [Hugo](https://gohugo.io/), and thus requires its installation to build the website locally. The [documentation about this is very clear](https://gohugo.io/getting-started/installing/) and I (@KevCaz) strongly recommend the use of a package manager, e.g [chocolatey](https://chocolatey.org/) on Windows, [brew](https://brew.sh/) on MacOS, `apt-get` on Debian/Ubuntu, `pacman` on ArcLinux, etc.
+
+
+## Clone the repository 
+
+
