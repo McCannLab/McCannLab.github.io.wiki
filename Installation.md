@@ -9,13 +9,13 @@ This website is built with [Hugo](https://gohugo.io/), and thus requires its ins
 
 ### For command line interface (CLI) users
 
-You can clone this repository as any other repository
+You can clone this repository as any other repository:
 
 ```
-git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.git
+git clone https://github.com/McCannLab/McCannLab.github.io.git
 ```
 
-But if you intend to rebuild the website locally then you need to include the submodules using the `--recurse-submodules` option.
+But if you intend to rebuild the website locally then you need to include the submodules using the `--recurse-submodules` option:
 
 ```
 git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.git
@@ -24,8 +24,8 @@ git clone --recurse-submodules https://github.com/McCannLab/McCannLab.github.io.
 ### For GitKraken user
 
 When you clone this repository with GitKraken, you will be aseked whether or not
-you want to initialize submodule. If you want to build the website, you must
-answer 'yes'. If it is the first time you've heard about submodule, you should better check out [this section of GitKraken documentation](https://support.gitkraken.com/working-with-repositories/submodules/) out.
+you want to initialize submodules. If you want to build the website, you must
+answer 'yes'. If it is the first time you've heard about submodules, you should better check out [this section of GitKraken documentation](https://support.gitkraken.com/working-with-repositories/submodules/) out.
 
 
 

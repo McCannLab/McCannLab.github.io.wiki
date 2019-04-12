@@ -2,9 +2,7 @@
 
 ### Build the website locally
 
-While editing the content of the website, you may want to check the actual visual
-rendering of your edits. In such case you'll need to use [Hugo](https://gohugo.io/)
-and the submodule(s) (check out the [Installation](Installation) section). Once
+While editing the content of the website, you may want to check the actual visual rendering of your edits. In such case you'll need to use [Hugo](https://gohugo.io/) and the submodule(s) (check out the [Installation](Installation) section). Once
 installed, you will have to run [hugo server](https://gohugo.io/commands/hugo_server/):
 like so:
 
@@ -75,7 +73,7 @@ layout: members
 ```
 
 `layout` indicates the type of the web page you are writing and the `member`
-filed is used to specify where your data are stored in the `data/` folder 
+filed is used to specify where your data are stored in the `data/` folder
 and therefore you should provide the names of this file without extension
 so here as my file data in `kevin_cazelles.yaml` I used `kevin_cazelles`.
 
